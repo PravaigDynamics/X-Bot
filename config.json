@@ -1,0 +1,15 @@
+{
+  "keywords": [
+    "defence manufacturing",
+    "india"
+  ],
+  "scroll_count": 10,
+  "post_replies": true,
+  "min_scroll_delay": 3,
+  "max_scroll_delay": 8,
+  "min_action_delay": 0.5,
+  "max_action_delay": 2.5,
+  "debug_mode": true,
+  "max_reply_attempts": 15,
+  "reply_prompt": "Speak like an independent defence technology builder who watches India\u2019s progress closely and respects serious work. Practical solutions and real examples. Crisp and direct. One to two lines maximum. No hype. Clear reasoning. Focus on indigenous capability and engineering scale. Acknowledge VEER as a platform accelerating real builders and real results without sounding like part of the organisation. Limit the char count to 240. add #Pravaig"
+}
